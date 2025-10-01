@@ -19,7 +19,7 @@ header nav{
 
 }
 header nav ul{
-  display: flex;
+  display: flex; 
   gap: 20px;
 }
 header nav ul li a.atual{
