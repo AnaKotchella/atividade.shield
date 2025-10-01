@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>os insanos</title>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li>
+                <a href="#">home</a>
+            </li>
+
+            <li>
+                <a href="#">contact</a>
+            </li>
+            <li>
+                <a href="#">about is</a>
+                <ul>
+                    <li>
+                        <a href="#">team</a>
+                    </li>
+                    <li>
+                        <a href="#">history</a>
+                    </li>
+                </ul>
+            </li>
+
+        </ul>
+    </nav>
+    <h1>titulo</h1>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus velit maiores quidem exercitationem corrupti
+        doloribus, veritatis cupiditate unde tenetur sunt dicta molestiae illo harum, a, ea impedit omnis ratione
+        facere.
+    </p>
+    <p id="btn-modal">abrir modal</p>
+    <div id="modal">
+        <div>
+            <h2>janela modal</h2>
+            <p>conteudo modal</p>
+
+
+        </div>
+    </div>
+    <style>
+        * {
+
+            text-decoration: none;
+            color: black;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        nav ul {
+            display: flex;
+
+        }
+
+        nav ul li {
+            padding: 1vw;
+        }
+
+        nav ul li ul {
+            display: none;
+        }
+
+        nav ul li:hover ul {
+            display: block;
+            background-color: rgb(218, 236, 134);
+            border-radius: 10px;
+            padding: 1vw;
+            position: absolute;
+        }
+
+        nav ul li a {
+            color: rgb(0, 0, 0);
+            border-bottom: 2px solid;
+        }
+
+        nav ul li a:houver {
+            color: blueviolet;
+            transition: 1s;
+
+        }
+
+        div#modal {
+            position: absolute;
+            top: 0;
+            width: 100vw;
+            height: 100vh;
+            background: #7712bb44;
+            display: none;
+        }
+
+        div#modal div {
+            background-color: white;
+            margin: 25vh 25VW;
+        }
+    </style>
+    <SCript>
+
+        let btnModal = document.getElementById("btn-modal");
+        let modal = document.getElementById("modal");
+        btnModal.addEventListener("click", function () {
+            console.log("foi");
+            modal.style.display="block";
+        });
+        modal.addEventListener("click", function(){
+            modal.style.display="none";
+        });
+
+
+
+    </SCript>
+</body>
+
+</html>
